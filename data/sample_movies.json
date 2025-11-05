@@ -1,0 +1,47 @@
+[
+  {
+    "id": 1,
+    "title": "The Shawshank Redemption",
+    "year": 1994,
+    "genres": ["Drama"],
+    "rating": 9.3,
+    "mood_tags": ["inspiring", "hopeful", "dramatic"],
+    "description": "Two imprisoned men bond over a number of years, finding solace and eventual redemption through acts of common decency."
+  },
+  {
+    "id": 2,
+    "title": "The Dark Knight",
+    "year": 2008,
+    "genres": ["Action", "Crime", "Drama"],
+    "rating": 9.0,
+    "mood_tags": ["intense", "thrilling", "dark"],
+    "description": "When the menace known as the Joker wreaks havoc and chaos on the people of Gotham, Batman must accept one of the greatest psychological and physical tests."
+  },
+  {
+    "id": 3,
+    "title": "Forrest Gump",
+    "year": 1994,
+    "genres": ["Drama", "Romance"],
+    "rating": 8.8,
+    "mood_tags": ["heartwarming", "inspiring", "emotional"],
+    "description": "The presidencies of Kennedy and Johnson unfold through the perspective of an Alabama man with an IQ of 75."
+  },
+  {
+    "id": 4,
+    "title": "Inception",
+    "year": 2010,
+    "genres": ["Action", "Sci-Fi", "Thriller"],
+    "rating": 8.8,
+    "mood_tags": ["mind-bending", "exciting", "complex"],
+    "description": "A thief who steals corporate secrets through the use of dream-sharing technology is given the inverse task of planting an idea."
+  },
+  {
+    "id": 5,
+    "title": "The Grand Budapest Hotel",
+    "year": 2014,
+    "genres": ["Comedy", "Drama"],
+    "rating": 8.1,
+    "mood_tags": ["whimsical", "quirky", "delightful"],
+    "description": "A writer encounters the owner of an aging high-class hotel, who tells him of his early years serving as a lobby boy."
+  }
+]

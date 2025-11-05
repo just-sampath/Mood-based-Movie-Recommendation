@@ -1,0 +1,77 @@
+{
+  "mood_to_genre": {
+    "happy": {
+      "primary_genres": ["Comedy", "Animation", "Musical", "Family"],
+      "secondary_genres": ["Adventure", "Fantasy"],
+      "weight": 1.0
+    },
+    "sad": {
+      "primary_genres": ["Drama", "Romance"],
+      "secondary_genres": ["Music", "Biography"],
+      "weight": 0.8
+    },
+    "excited": {
+      "primary_genres": ["Action", "Adventure", "Sci-Fi"],
+      "secondary_genres": ["Thriller", "Fantasy"],
+      "weight": 1.0
+    },
+    "anxious": {
+      "primary_genres": ["Thriller", "Mystery", "Horror"],
+      "secondary_genres": ["Crime", "Sci-Fi"],
+      "weight": 0.6
+    },
+    "relaxed": {
+      "primary_genres": ["Documentary", "Drama"],
+      "secondary_genres": ["Music", "History"],
+      "weight": 0.7
+    },
+    "romantic": {
+      "primary_genres": ["Romance", "Drama"],
+      "secondary_genres": ["Comedy", "Musical"],
+      "weight": 0.9
+    },
+    "angry": {
+      "primary_genres": ["Action", "Crime", "Thriller"],
+      "secondary_genres": ["War", "Western"],
+      "weight": 0.5
+    },
+    "bored": {
+      "primary_genres": ["Action", "Comedy", "Adventure"],
+      "secondary_genres": ["Sci-Fi", "Fantasy", "Animation"],
+      "weight": 0.8
+    },
+    "curious": {
+      "primary_genres": ["Documentary", "Mystery", "Sci-Fi"],
+      "secondary_genres": ["Biography", "History", "Fantasy"],
+      "weight": 0.9
+    },
+    "nostalgic": {
+      "primary_genres": ["Drama", "Family", "Animation"],
+      "secondary_genres": ["History", "Biography", "Music"],
+      "weight": 0.8
+    }
+  },
+  "emotion_categories": {
+    "positive": ["happy", "excited", "relaxed", "romantic", "curious"],
+    "negative": ["sad", "anxious", "angry"],
+    "neutral": ["bored", "nostalgic"]
+  },
+  "intensity_modifiers": {
+    "very_high": {
+      "multiplier": 1.5,
+      "description": "Extremely intense mood"
+    },
+    "high": {
+      "multiplier": 1.2,
+      "description": "Strong mood"
+    },
+    "medium": {
+      "multiplier": 1.0,
+      "description": "Moderate mood"
+    },
+    "low": {
+      "multiplier": 0.8,
+      "description": "Mild mood"
+    }
+  }
+}
